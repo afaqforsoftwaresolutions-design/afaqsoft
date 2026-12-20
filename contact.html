@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تواصل مع آفاق للحلول البرمجية للاستفسارات والأفكار والمشاريع التقنية.">
+  <meta name="theme-color" content="#102b50">
+
+  <title>تواصل معنا | آفاق للحلول البرمجية</title>
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- رأس الصفحة -->
+  <header class="site-header">
+    <div class="container header-content">
+
+      <a href="index.html" class="logo">
+        <span class="logo-icon">آ</span>
+        <span class="logo-text">
+          <strong>آفاق</strong>
+          <small>للحلول البرمجية</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="فتح القائمة"
+        aria-expanded="false"
+        aria-controls="mainNav">
+        ☰
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="services.html">خدماتنا</a>
+        <a href="apps.html">تطبيقاتنا</a>
+        <a href="contact.html" class="active">تواصل معنا</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- مقدمة الصفحة -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label">يسعدنا تواصلك</span>
+        <h1>تواصل معنا</h1>
+        <p>
+          لديك فكرة أو استفسار أو مشروع ترغب في تطويره؟
+          يسعدنا أن تكون بداية التواصل من هنا.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- محتوى التواصل -->
+    <section class="section">
+      <div class="container contact-layout">
+
+        <div class="contact-info">
+
+          <span class="section-label">نحن هنا للاستماع إليك</span>
+
+          <h2>لنبقَ على تواصل</h2>
+
+          <p>
+            نرحب باستفساراتك وملاحظاتك وأفكارك المتعلقة
+            بالتطبيقات والحلول البرمجية.
+          </p>
+
+          <div class="contact-info-card">
+            <div class="contact-icon">🌐</div>
+            <div>
+              <h3>نطاق عملنا</h3>
+              <p>اليمن والدول العربية</p>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-icon">📱</div>
+            <div>
+              <h3>تطبيقاتنا</h3>
+              <p>تعرّف على منتجاتنا الرقمية عبر صفحة التطبيقات.</p>
+              <a href="apps.html">استكشف التطبيقات</a>
+            </div>
+          </div>
+
+          <div class="contact-info-card">
+            <div class="contact-icon">▶</div>
+            <div>
+              <h3>Google Play</h3>
+              <p>يمكنك زيارة صفحة المطور للاطلاع على تطبيقاتنا.</p>
+              <a
+                href="https://play.google.com/store/apps/dev?id=7512731783347890578"
+                target="_blank"
+                rel="noopener noreferrer">
+                زيارة صفحة المطور
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+
+        <!-- نموذج التواصل -->
+        <div class="contact-form-wrapper">
+
+          <h2>أرسل استفسارك</h2>
+
+          <p>
+            يمكنك كتابة رسالتك ونسخها لإرسالها عبر وسيلة
+            التواصل المناسبة.
+          </p>
+
+          <form id="contactForm">
+
+            <div class="form-group">
+              <label for="contactName">الاسم</label>
+              <input
+                type="text"
+                id="contactName"
+                name="name"
+                placeholder="اكتب اسمك"
+                autocomplete="name"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject">موضوع الرسالة</label>
+              <input
+                type="text"
+                id="contactSubject"
+                name="subject"
+                placeholder="موضوع استفسارك"
+                required>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage">الرسالة</label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                rows="6"
+                placeholder="اكتب رسالتك هنا..."
+                required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">
+              نسخ الرسالة
+            </button>
+
+            <p id="contactStatus" class="form-status" role="status" aria-live="polite"></p>
+
+          </form>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- رسالة ختامية -->
+    <section class="cta-section">
+      <div class="container cta-content">
+
+        <span class="section-label">آفاق للحلول البرمجية</span>
+
+        <h2>آفاق... حلول رقمية تصنع فرقًا</h2>
+
+        <p>
+          نؤمن أن كل فكرة جيدة يمكن أن تكون بداية
+          لمنتج رقمي يقدم قيمة حقيقية.
+        </p>
+
+        <div class="cta-actions">
+          <a href="apps.html" class="btn btn-primary">
+            اكتشف تطبيقاتنا
+          </a>
+
+          <a href="index.html" class="btn btn-outline">
+            العودة للرئيسية
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- تذييل الصفحة -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">آ</span>
+          <span class="logo-text">
+            <strong>آفاق</strong>
+            <small>للحلول البرمجية</small>
+          </span>
+        </a>
+
+        <p>آفاق... حلول رقمية تصنع فرقًا</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="services.html">خدماتنا</a>
+        <a href="apps.html">تطبيقاتنا</a>
+        <a href="privacy.html">الخصوصية</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          جميع الحقوق محفوظة ©
+          <span id="currentYear"></span>
+          آفاق للحلول البرمجية
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("contactForm");
+      const status = document.getElementById("contactStatus");
+
+      if (!form || !status) return;
+
+      form.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const name = document.getElementById("contactName").value.trim();
+        const subject = document.getElementById("contactSubject").value.trim();
+        const message = document.getElementById("contactMessage").value.trim();
+
+        if (!name || !subject || !message) {
+          status.textContent = "يرجى تعبئة جميع الحقول.";
+          return;
+        }
+
+        const fullMessage =
+          "الاسم: " + name + "\n" +
+          "الموضوع: " + subject + "\n\n" +
+          message;
+
+        try {
+          await navigator.clipboard.writeText(fullMessage);
+          status.textContent = "تم نسخ رسالتك. يمكنك الآن لصقها وإرسالها عبر وسيلة التواصل المناسبة.";
+        } catch (error) {
+          status.textContent = "تعذر النسخ التلقائي. يمكنك تحديد نص الرسالة ونسخه يدويًا.";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
